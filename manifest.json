@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "io.github.yoruanekaze.paste-image",
+  "id": "io.github.yoruamekaze.paste-image",
   "name": "粘贴图片为附件 / Paste Image",
   "version": "0.1.0",
   "description": "在输入框按 Ctrl+V 粘贴图片（含微信、QQ 复制来的图片）时，直接把图片本身作为附件送进对话，不再插入图片路径或链接。",
