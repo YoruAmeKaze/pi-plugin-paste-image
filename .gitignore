@@ -1,0 +1,11 @@
+# 打包产物（.piplug / .submission.json）
+dist/
+
+# 依赖
+node_modules/
+
+# 编辑器与系统杂物
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
