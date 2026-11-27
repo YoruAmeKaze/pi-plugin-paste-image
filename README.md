@@ -3,7 +3,7 @@
 PI-Desktop 插件：在对话输入框里按 **Ctrl+V** 粘贴图片时，图片直接作为附件进入对话，
 不再插入图片路径或链接。微信、QQ 里“复制”的图片同样适用。
 
-- 插件 id：`io.github.yoruanekaze.paste-image`
+- 插件 id：`io.github.yoruamekaze.paste-image`
 - 当前版本：`0.1.0`
 - 许可证：MIT
 - 要求：PI-Desktop `>= 0.8.0`
@@ -53,7 +53,7 @@ LICENSE, CHANGELOG.md
 
 ## 安装
 
-在 Plugins 页面安装打包后的 `dist/io.github.yoruanekaze.paste-image-<version>.piplug`，或在
+在 Plugins 页面安装打包后的 `dist/io.github.yoruamekaze.paste-image-<version>.piplug`，或在
 **Load development plugin** 里直接选本目录。安装后无需额外设置，直接粘贴图片即可。
 
 ## 开发
